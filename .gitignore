@@ -1,0 +1,20 @@
+# Dependencias
+node_modules/
+
+# Credenciales
+.env
+.env.*
+!.env.example
+
+# Imagenes de Docker
+*.tar
+*.tar.gz
+images_docker/
+
+# Archivos de bases de datos
+*.mdf
+*.ldf
+*.bak
+
+# Registros
+*.log
